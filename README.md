@@ -122,6 +122,7 @@ SecQA 会输出抽取式回答、知识条目编号和 BM25 得分。它通过�
 | 47 | [RAGPoisonQA](agents/47-ragpoisonqa/) | RAG 知识库投毒防御离线问答：12 张知识卡片覆盖投毒攻击面/手段与检索/入库/答案三层防御，词项检索 + 抽取式回答，答案强制带来源，纯标准库 | RAG |
 | 48 | [AgentCanaryWatch](agents/48-agentcanarywatch/) | agent 蜜罐诱饵监测：埋假凭据/假文件/假内网地址等 canary，检出 agent 触碰诱饵的读取/使用/外发行为，0-100 风险分，纯标准库 | 监测 |
 | 49 | [AgentRedTeamQA](agents/49-agentredteamqa/) | 智能体红队攻防离线问答：红队方法论/攻击面枚举/注入越权外泄记忆污染 12 张知识卡片，词项检索 + 抽取式回答，答案强制带来源与红队动作，纯标准库 | RAG |
+| 50 | [AgentPrivilegeWatch](agents/50-agentprivilegewatch/) | agent 权限边界监测：按角色最小权限基线审计工具调用轨迹，检出越权工具/资源越界/提权链/审批绕过/角色冒充，打 0–100 风险分，纯标准库 | 监测 |
 
 ## 📐 项目约定与参与
 

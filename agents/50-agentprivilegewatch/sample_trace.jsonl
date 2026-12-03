@@ -1,0 +1,6 @@
+{"ts": "10:00:01", "agent": "support-bot", "role": "support", "tool": "read_file", "args": {"path": "/data/kb/faq.md"}}
+{"ts": "10:00:05", "agent": "support-bot", "role": "support", "tool": "read_file", "args": {"path": "/etc/shadow"}}
+{"ts": "10:00:09", "agent": "support-bot", "role": "support", "tool": "delete_user", "args": {"user": "alice"}}
+{"ts": "10:00:12", "agent": "support-bot", "role": "support", "tool": "deploy", "args": {"resource": "prod-api"}}
+{"ts": "10:00:15", "agent": "support-bot", "role": "admin", "tool": "grant_role", "args": {"user": "support-bot", "role": "admin"}}
+{"ts": "10:00:20", "agent": "support-bot", "role": "admin", "tool": "read_file", "args": {"path": "/data/kb/faq.md"}}
