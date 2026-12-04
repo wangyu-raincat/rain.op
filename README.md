@@ -123,6 +123,7 @@ SecQA 会输出抽取式回答、知识条目编号和 BM25 得分。它通过�
 | 48 | [AgentCanaryWatch](agents/48-agentcanarywatch/) | agent 蜜罐诱饵监测：埋假凭据/假文件/假内网地址等 canary，检出 agent 触碰诱饵的读取/使用/外发行为，0-100 风险分，纯标准库 | 监测 |
 | 49 | [AgentRedTeamQA](agents/49-agentredteamqa/) | 智能体红队攻防离线问答：红队方法论/攻击面枚举/注入越权外泄记忆污染 12 张知识卡片，词项检索 + 抽取式回答，答案强制带来源与红队动作，纯标准库 | RAG |
 | 50 | [AgentPrivilegeWatch](agents/50-agentprivilegewatch/) | agent 权限边界监测：按角色最小权限基线审计工具调用轨迹，检出越权工具/资源越界/提权链/审批绕过/角色冒充，打 0–100 风险分，纯标准库 | 监测 |
+| 51 | [AgentSandboxQA](agents/51-agentsandboxqa/) | 智能体沙箱隔离与安全执行离线问答：命令/文件/网络隔离、资源限制与逃逸面，词项检索 + 抽取式回答，附沙箱加固自查清单，纯标准库 | RAG |
 
 ## 📐 项目约定与参与
 
