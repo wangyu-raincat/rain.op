@@ -125,6 +125,7 @@ SecQA 会输出抽取式回答、知识条目编号和 BM25 得分。它通过�
 | 50 | [AgentPrivilegeWatch](agents/50-agentprivilegewatch/) | agent 权限边界监测：按角色最小权限基线审计工具调用轨迹，检出越权工具/资源越界/提权链/审批绕过/角色冒充，打 0–100 风险分，纯标准库 | 监测 |
 | 51 | [AgentSandboxQA](agents/51-agentsandboxqa/) | 智能体沙箱隔离与安全执行离线问答：命令/文件/网络隔离、资源限制与逃逸面，词项检索 + 抽取式回答，附沙箱加固自查清单，纯标准库 | RAG |
 | 52 | [AgentOutputGuard](agents/52-agentoutputguard/) | agent 输出内容安全审计：凭据/PII/系统提示回显/注入回显/危险命令/内网资产六组规则，拦截/脱敏/放行三档处置，纯标准库 | 监测 |
+| 53 | [AgentLeakQA](agents/53-agentleakqa/) | 智能体敏感信息外泄防御离线问答：凭据/PII 外泄面/渠道分级/回显/诱导外泄/检测响应，词项检索 + 抽取式回答，附外泄防御自查清单，纯标准库 | RAG |
 
 ## 📐 项目约定与参与
 
