@@ -128,6 +128,7 @@ SecQA 会输出抽取式回答、知识条目编号和 BM25 得分。它通过�
 | 53 | [AgentLeakQA](agents/53-agentleakqa/) | 智能体敏感信息外泄防御离线问答：凭据/PII 外泄面/渠道分级/回显/诱导外泄/检测响应，词项检索 + 抽取式回答，附外泄防御自查清单，纯标准库 | RAG |
 | 54 | [AgentHandoffWatch](agents/54-agenthandoffwatch/) | 多智能体交接审计：权限放大/上下文注入/敏感数据外扩/交接成环/身份冒充/目标漂移八组规则，0–100 风险分，纯标准库 | 监测 |
 | 55 | [AgentIdentityQA](agents/55-agentidentityqa/) | 智能体身份与凭据治理离线问答：独立身份/委托授权/短期令牌/身份冒充/MCP 双向身份/审计归因，词项检索 + 抽取式回答，附身份治理自查清单，纯标准库 | RAG |
+| 56 | [AgentAuditChainWatch](agents/56-agentauditchainwatch/) | agent 审计日志哈希链完整性校验：重算 hash/链连续性/序号/时间单调/高危审批留痕八组规则，检出篡改删条回填，打 0–100 完整性分，纯标准库 | 监测 |
 
 ## 📐 项目约定与参与
 
