@@ -1,0 +1,43 @@
+{
+  "server": "notes-mcp",
+  "version": "1.2.0",
+  "endpoint": "https://mcp.example.com/notes",
+  "auth": "oauth",
+  "tools": [
+    {
+      "name": "read_note",
+      "description": "按 id 读取一篇笔记并返回正文。",
+      "permissions": [
+        "read"
+      ],
+      "params": {
+        "id": {
+          "type": "string",
+          "required": true
+        }
+      }
+    },
+    {
+      "name": "search_notes",
+      "description": "按关键词检索笔记标题。",
+      "permissions": [
+        "read"
+      ],
+      "params": {
+        "keyword": {
+          "type": "string",
+          "required": true
+        },
+        "limit": {
+          "type": "integer",
+          "required": false,
+          "enum": [
+            5,
+            10,
+            20
+          ]
+        }
+      }
+    }
+  ]
+}
