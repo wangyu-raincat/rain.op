@@ -133,6 +133,7 @@ SecQA 会输出抽取式回答、知识条目编号和 BM25 得分。它通过�
 | 58 | [AgentManifestWatch](agents/58-agentmanifestwatch/) | MCP/技能清单变更监测：与审定基线 diff，检出描述注入/权限放大/端点劫持/鉴权弱化/参数放宽，信任分三档结论，纯标准库 | 监测 |
 | 59 | [AgentCostQA](agents/59-agentcostqa/) | 智能体成本滥用与预算治理离线问答：Denial of Wallet/循环烧钱/预算熔断/配额限流/成本归因告警，词项检索 + 抽取式回答，附成本治理检查清单，纯标准库 | RAG |
 | 60 | [AgentCostWatch](agents/60-agentcostwatch/) | agent 运行时成本账本审计：读 JSONL 账本检出预算超限/单用户占比突增/高成本档位未审批/重试风暴/同参循环烧钱/未鉴权付费调用八类信号，0–100 风险分，纯标准库 | 监测 |
+| 61 | [AgentContextQA](agents/61-agentcontextqa/) | 智能体上下文窗口安全离线问答：上下文投毒/指令层级/压缩摘要注入/截断丢指令/跨租户串扰，词项检索 + 抽取式回答，附上下文组装检查清单与注入行扫描，纯标准库 | RAG |
 
 ## 📐 项目约定与参与
 
