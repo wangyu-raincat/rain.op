@@ -138,6 +138,7 @@ SecQA 会输出抽取式回答、知识条目编号和 BM25 得分。它通过�
 | 63 | [AgentTraceQA](agents/63-agenttraceqa/) | 智能体可观测性与追踪治理离线问答：trace/span 模型/跨 MCP 传播/日志脱敏/采样留存/回放复现/评测闭环，词项检索 + 抽取式回答，附 trace 日志完整性扫描，纯标准库 | RAG |
 | 64 | [AgentTraceWatch](agents/64-agenttracewatch/) | agent trace 流完整性与因果审计：读 JSONL span 日志检出父链成环/孤儿/因果倒置/高危无审批 span/采样证据缺口/跨租户串扰/重试风暴/凭据明文八组信号，0–100 风险分，纯标准库 | 监测 |
 | 65 | [AgentMultimodalQA](agents/65-agentmultimodalqa/) | 多模态智能体安全离线问答：图片文字/隐藏层/元数据/界面伪造/音频指令注入与模态信任分级、入库净化、区域级引用溯源，词项检索 + 抽取式回答，附媒体入库清单扫描，纯标准库 | RAG |
+| 66 | [AgentMultimodalWatch](agents/66-agentmultimodalwatch/) | 多模态智能体会话审计：读 JSONL 会话事件检出不可信媒体触发工具调用/OCR 指令注入/二维码自动跟随/凭截图付款/EXIF 未剥离/跨租户媒体复用十组信号，按会话打 0–100 风险分，纯标准库 | 监测 |
 
 ## 📐 项目约定与参与
 
